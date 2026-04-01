@@ -1,7 +1,7 @@
 ## Hi there 👋
 # 💫 About Me:
 
-## Hi there! 👋 I'm Deepali Singh<br><br>## 🚀 QA Engineer | Automation Testing Enthusiast<br><br>**Quality Assurance Engineer** with **2.5+ years** of experience testing enterprise applications including **Hospital Management Systems (HIMS)**, **ERP**, **HRMS**, and **Resource Management Systems**.<br><br>### 🛠️ **What I Do**<br>- **Manual & Automation Testing** (Selenium, Playwright, Python/Java)<br>- **API Testing** (Postman) & **Performance Testing** (JMeter)<br>- **Defect Tracking** (JIRA, Orangescrum) in **Agile/Scrum** environments<br>- **CI/CD** support (Jenkins, Docker)<br><br>### 🔥 **Key Projects**<br>- **HIMS**: OPD, IPD, Billing, Lab, Pharmacy modules<br>- **ERP**: Inventory, Sales, POS, Gate Pass workflows  <br>- **HRMS**: Employee Onboarding, Attendance, Leave Management<br><br>### 📚 **Skills**
+## Hi there! 👋 I'm Deepali Singh<br><br>🚀 QA Engineer | Automation Testing Enthusiast<br><br>**Quality Assurance Engineer** with **2.5+ years** of experience testing enterprise applications including **Hospital Management Systems (HIMS)**, **ERP**, **HRMS**, and **Resource Management Systems**.<br><br>### 🛠️ **What I Do**<br>- **Manual & Automation Testing** (Selenium, Playwright, Python/Java)<br>- **API Testing** (Postman) & **Performance Testing** (JMeter)<br>- **Defect Tracking** (JIRA, Orangescrum) in **Agile/Scrum** environments<br>- **CI/CD** support (Jenkins, Docker)<br><br>### 🔥 **Key Projects**<br>- **HIMS**: OPD, IPD, Billing, Lab, Pharmacy modules<br>- **ERP**: Inventory, Sales, POS, Gate Pass workflows  <br>- **HRMS**: Employee Onboarding, Attendance, Leave Management<br><br>### 📚 **Skills**
  
  
 ## 🌐 Socials:
